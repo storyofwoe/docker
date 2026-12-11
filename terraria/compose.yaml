@@ -1,0 +1,16 @@
+services:
+  terraria:
+    image: ryshe/terraria:vanilla-latest
+    container_name: terraria
+    restart: no
+    stdin_open: true
+    tty: true
+    ports:
+      - "7777:7777"
+    volumes:
+      - ./world:/root/.local/share/Terraria/Worlds
+    command: -world /root/.local/share/Terraria/Worlds/new-world.wld
+    logging:
+      driver: json-file
+      options:
+        max-size: "200k"
