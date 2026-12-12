@@ -6,4 +6,4 @@ services:
     restart: unless-stopped
     container_name: web
     volumes:
-      - ./pages:/usr/share/nginx/html
+      - ./pages:/usr/share/nginx/html:ro
