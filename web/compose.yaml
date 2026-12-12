@@ -4,3 +4,6 @@ services:
     ports:
       - "8080:80"
     restart: unless-stopped
+    container_name: web
+    volumes:
+      - ./pages:/usr/share/nginx/html
